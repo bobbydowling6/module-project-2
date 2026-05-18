@@ -19,14 +19,11 @@ def main():
     print("=" * 60)
 
     # TODO: uncomment these lines once pipeline.py is implemented
-    # pipeline = DataPipeline(DATA_PATH)
-    # results = pipeline.run()
+    pipeline = DataPipeline(DATA_PATH)
+    results = pipeline.run()
 
     # TODO: print a short summary using the results dict, e.g.:
-    # print(f"  Top location by headcount: {results['headcount_by_location'].idxmax()}")
-
-    print("Pipeline not yet implemented — fill in pipeline.py to continue.")
-
+    print(f"  Top location by headcount: {results['headcount_by_location'].idxmax()}")
 
 if __name__ == "__main__":
     main()
